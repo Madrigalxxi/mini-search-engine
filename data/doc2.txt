@@ -1,0 +1,1 @@
+Python is a versatile language favored for data science, scripting, and machine learning projects.
